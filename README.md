@@ -1,7 +1,7 @@
 # Numerical Modeling and Simulation for Acoustics: Homework
 
 MATLAB codes, plots and report for the three homework assignments of the course
-*Numerical Modeling and Simulation for Acoustics* (Prof. I. Mazzieri), A.Y. 2026/2027.
+*Numerical Modeling and Simulation for Acoustics*, A.Y. 2026/2027.
 
 **Authors:** Luigi Schipani, Pierre Corona
 
